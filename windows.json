@@ -31644,5 +31644,12 @@
                       "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.6.5-p5/cfa830b68670faa4cf005194f2111cb2dbd0ba6208b2503b22be2548e1f304eb.gz",
                       "download_size":  735
                   }
-              ]
+              ],
+    "full":  {
+                 "version":  "0.7.1",
+                 "filename":  "Lost-World-Reborn-0.7.1-Windows-x64.zip",
+                 "url":  "https://github.com/dev-kashikoi/lwr-client-releases/releases/download/v0.7.1/Lost-World-Reborn-0.7.1-Windows-x64.zip",
+                 "size":  929856797,
+                 "sha256":  "0702249f17965eac8ab03ab6e995a1c2f99d24ddc3b81655024147e78d332d9f"
+             }
 }

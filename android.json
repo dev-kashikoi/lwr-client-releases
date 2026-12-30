@@ -1,13 +1,13 @@
 {
-    "schema":  1,
-    "version":  "0.7.3",
-    "version_code":  502070,
-    "min_version":  "0.7.1",
-    "package":  "",
-    "url":  "https://github.com/gustavostj9-jpg/lwr-client-releases/releases/download/v0.7.3/LostWorldReborn-0.7.3.apk",
-    "size":  123465639,
-    "sha256":  "ca183a4c24f1d065c69b012e3160379581589d7b4cda8c88df6a35fc58cba84e",
-    "min_sdk":  26,
-    "notes":  "",
-    "updated":  "2026-12-23T11:52:40+01:00"
+  "schema": 1,
+  "version": "0.7.4",
+  "version_code": 502071,
+  "min_version": "0.7.1",
+  "package": "",
+  "url": "https://github.com/dev-kashikoi/lwr-client-releases/releases/download/v0.7.4/LostWorldReborn-0.7.4.apk",
+  "size": 126512907,
+  "sha256": "56dfe93d00c847afe5700eb495c071d53fdca065d98cf7f69c755e223ef0656e",
+  "min_sdk": 26,
+  "notes": "O servidor mudou de endereço. Instale por cima, sem desinstalar.",
+  "updated": "2026-12-29T21:14:19-03:00"
 }
